@@ -2,9 +2,10 @@ from django.dispatch import receiver
 from django.urls import reverse
 from django.utils.translation import gettext_lazy as _
 
-from pretalx.common.signals import activitylog_display
+from pretalx.common.signals import activitylog_display, register_data_exporters
 from pretalx.orga.signals import nav_event_settings
 
+from .exporter import OpassExporter
 from .views import SETTINGS_UPDATE_ACTION
 
 SETTINGS_VIEW_NAME = "plugins:pretalx_opass:settings"
@@ -28,3 +29,8 @@ def pretalx_opass_activitylog_display(sender, activitylog, **kwargs):
     if activitylog.action_type == SETTINGS_UPDATE_ACTION:
         return _("The OPass settings have been modified.")
     return None
+
+
+@receiver(register_data_exporters, dispatch_uid="pretalx_opass_register_exporter")
+def pretalx_opass_register_exporter(sender, **kwargs):
+    return OpassExporter
