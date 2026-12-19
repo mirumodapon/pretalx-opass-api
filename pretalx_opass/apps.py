@@ -15,6 +15,9 @@ class PluginApp(AppConfig):
         visible = True
         version = __version__
         category = "FEATURE"
+        settings_links = [
+            (gettext_lazy("Settings"), "plugins:pretalx_opass:settings", {})
+        ]
 
     def ready(self):
         from . import signals  # noqa: PLC0415, F401 -- imported for receiver registration side effects
