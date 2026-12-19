@@ -3,7 +3,8 @@ name = "pretalx-opass"
 dynamic = ["version"]
 description = "pretalx plugin for OPass"
 readme = "README.rst"
-license = {text = "Apache Software License"}
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
 keywords = ["pretalx"]
 authors = [
   {name = "COSCUP", email = "your-email@example.org"},
@@ -33,7 +34,7 @@ pretalx_opass = "pretalx_opass:PretalxPluginMeta"
 
 [build-system]
 build-backend = "setuptools.build_meta"
-requires = ["setuptools"]
+requires = ["setuptools>=77"]
 
 [tool.setuptools]
 include-package-data = true

@@ -72,9 +72,9 @@ install pretalx up front yourself:
 License
 -------
 
-Copyright 2026 COSCUP
+Copyright 2026 Mirumo
 
-Released under the terms of the Apache License 2.0
+Released under the terms of the GNU Affero General Public License v3.0 only
 
 
 .. _pretalx: https://github.com/pretalx/pretalx
