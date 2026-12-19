@@ -1,0 +1,12 @@
+{% extends "orga/settings/base.html" %}
+{% load i18n %}
+
+{% block extra_title %}{% translate "OPass" %} ::
+{% endblock extra_title %}
+
+{% block settings_content %}
+    {% #page_heading %}
+    {% translate "OPass" %}
+    {% /page_heading %}
+    {% include "orga/includes/base_form.html" %}
+{% endblock settings_content %}
