@@ -1,0 +1,6 @@
+recursive-include pretalx_opass/static *
+recursive-include pretalx_opass/templates *
+exclude pretalx_opass/locale/django.pot
+recursive-include pretalx_opass/locale *
+recursive-include pretalx_opass *.py
+include justfile
